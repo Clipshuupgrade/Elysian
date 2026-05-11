@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ Advanced Features
+## ✨ Advanced Features:
 
 ### 🎯 Enhanced Gameplay
 - **Aimbot Precision** – Advanced targeting algorithms
